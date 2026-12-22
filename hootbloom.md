@@ -24,7 +24,6 @@ HootBloom is developed and maintained by:
 - **Developer:** Geeta Negi
 - **Email:** geetanegi550@gmail.com
 - **Application:** HootBloom
-- **Android Package:** `com.negix.HootBloom`
 
 For questions, privacy concerns, or support requests, please contact us using the email address above.
 
