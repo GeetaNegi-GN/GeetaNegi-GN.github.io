@@ -1,9 +1,9 @@
-# TinyTots Privacy Policy
+# HootBloom Privacy Policy
 
 **Effective Date:** December 15, 2026  
 **Last Updated:** December 15, 2026
 
-**Application Name:** TinyTots  
+**Application Name:** HootBloom  
 **Developer:** Geeta Negi  
 **Privacy Contact:** geetanegi550@gmail.com
 
@@ -11,35 +11,35 @@
 
 ## 1. Introduction
 
-Welcome to **TinyTots – Little Steps, Big Learning!**
+Welcome to **HootBloom – Little Steps, Big Learning!**
 
-TinyTots is an educational mobile application designed for preschool and kindergarten children. It helps young learners explore letters, numbers, colours, shapes, fruits, vegetables, animals, birds, body parts, phonics, tracing, matching games, and other early-learning activities.
+HootBloom is an educational mobile application designed for preschool and kindergarten children. It helps young learners explore letters, numbers, colours, shapes, fruits, vegetables, animals, birds, body parts, phonics, tracing, matching games, and other early-learning activities.
 
-We understand the importance of protecting children's privacy. This Privacy Policy explains what information TinyTots processes, what information is stored on your device, how the application uses device services, and how parents and guardians can manage or delete locally stored learning progress.
+We understand the importance of protecting children's privacy. This Privacy Policy explains what information HootBloom processes, what information is stored on your device, how the application uses device services, and how parents and guardians can manage or delete locally stored learning progress.
 
 ## 2. Developer Information
 
-TinyTots is developed and maintained by:
+HootBloom is developed and maintained by:
 
 - **Developer:** Geeta Negi
 - **Email:** geetanegi550@gmail.com
-- **Application:** TinyTots
-- **Android Package:** `com.negix.tinytots`
+- **Application:** HootBloom
+- **Android Package:** `com.negix.HootBloom`
 
 For questions, privacy concerns, or support requests, please contact us using the email address above.
 
 ## 3. Information We Collect
 
-TinyTots is designed to operate without requiring user registration or child accounts.
+HootBloom is designed to operate without requiring user registration or child accounts.
 
 The application does not ask children to provide personal information to access its educational activities.
 
 Based on the current application design:
 
-- **No account registration:** TinyTots does not require users to create an account or log in.
+- **No account registration:** HootBloom does not require users to create an account or log in.
 - **No personal profile:** The application does not require a child's name, date of birth, phone number, or home address.
-- **No advertising identifiers:** TinyTots does not use advertising SDKs or intentionally collect Android Advertising IDs or Apple's IDFA.
-- **No location collection:** TinyTots does not require location information for its learning activities.
+- **No advertising identifiers:** HootBloom does not use advertising SDKs or intentionally collect Android Advertising IDs or Apple's IDFA.
+- **No location collection:** HootBloom does not require location information for its learning activities.
 - **No developer-operated learning backend:** Learning progress is designed to be stored locally rather than transmitted to a developer-operated server.
 - **No user-uploaded content:** The application does not require children to upload photographs, videos, or recordings.
 
@@ -47,7 +47,7 @@ The app store provider and the device operating system may independently process
 
 ## 4. Information Stored on Your Device
 
-TinyTots stores learning progress locally so children can continue their activities without losing their progress.
+HootBloom stores learning progress locally so children can continue their activities without losing their progress.
 
 Depending on the features used, locally stored information may include:
 
@@ -72,7 +72,7 @@ In the current implementation, persistent native iOS storage has not been fully 
 
 ## 5. Children's Privacy
 
-TinyTots is designed for young children, approximately ages 2–6.
+HootBloom is designed for young children, approximately ages 2–6.
 
 We aim to provide a safe and age-appropriate learning environment.
 
@@ -99,17 +99,17 @@ Locally stored learning progress is used to:
 3. Help children resume previously completed or started lessons.
 4. Support educational features such as flashcards, tracing, phonics, and interactive learning activities.
 
-TinyTots does not use locally stored learning progress for targeted advertising or behavioural profiling.
+HootBloom does not use locally stored learning progress for targeted advertising or behavioural profiling.
 
 ## 7. Third-Party Services
 
-TinyTots is designed to avoid unnecessary third-party services.
+HootBloom is designed to avoid unnecessary third-party services.
 
 The application does not intentionally integrate advertising, analytics, authentication, or cloud database services into its core offline learning functionality.
 
 ### Device Text-to-Speech
 
-TinyTots uses the device's built-in Text-to-Speech functionality to speak educational words, letters, and lesson instructions.
+HootBloom uses the device's built-in Text-to-Speech functionality to speak educational words, letters, and lesson instructions.
 
 On Android, this uses the standard Android TextToSpeech system service.
 
@@ -117,15 +117,15 @@ Depending on the device configuration, speech synthesis may be performed locally
 
 If a cloud-assisted speech engine is enabled on the device, its provider may process speech requests according to its own privacy policy and settings.
 
-TinyTots does not record a child's voice through this functionality.
+HootBloom does not record a child's voice through this functionality.
 
 ### App Stores
 
-If TinyTots is downloaded through Google Play or another application store, that platform may independently process information in accordance with its own privacy policy.
+If HootBloom is downloaded through Google Play or another application store, that platform may independently process information in accordance with its own privacy policy.
 
 ## 8. Advertising and Analytics
 
-TinyTots is intended to provide an educational experience without advertisements.
+HootBloom is intended to provide an educational experience without advertisements.
 
 The application is not designed to include behavioural advertising or advertising-based child profiling.
 
@@ -133,7 +133,7 @@ The application does not intentionally send learning activity information to thi
 
 ## 9. Device Permissions and Audio
 
-TinyTots follows a permission-minimisation approach.
+HootBloom follows a permission-minimisation approach.
 
 ### Audio
 
@@ -141,7 +141,7 @@ The application uses device audio output for spoken educational instructions thr
 
 ### Microphone
 
-TinyTots does not need microphone access for its current learning activities and is not designed to record children speaking.
+HootBloom does not need microphone access for its current learning activities and is not designed to record children speaking.
 
 ### Camera and Photos
 
@@ -153,7 +153,7 @@ The application does not need location or contacts access for its learning funct
 
 ### Internet Access
 
-TinyTots is designed around offline learning content and bundled educational assets.
+HootBloom is designed around offline learning content and bundled educational assets.
 
 Any permissions included in a particular release build should be checked against that build's final merged Android manifest.
 
@@ -175,13 +175,13 @@ Locally stored learning progress remains on the device until it is cleared or th
 
 Parents and guardians can delete local progress by:
 
-1. Opening TinyTots.
+1. Opening HootBloom.
 2. Navigating to the **About & Privacy** section.
 3. Using the **Clear Saved Progress** option, if available in the installed version.
 
 Alternatively, parents can use Android device settings:
 
-**Settings → Apps → TinyTots → Storage → Clear Data**
+**Settings → Apps → HootBloom → Storage → Clear Data**
 
 Uninstalling the application also removes its local application data, subject to operating-system backup settings.
 
@@ -191,7 +191,7 @@ In the current implementation, learning progress may be held temporarily in memo
 
 ### Account Deletion
 
-TinyTots does not require user accounts. Therefore, there is no TinyTots account or developer-operated account profile that needs to be deleted.
+HootBloom does not require user accounts. Therefore, there is no HootBloom account or developer-operated account profile that needs to be deleted.
 
 For privacy questions or requests, contact us at:
 
@@ -212,7 +212,7 @@ Parents and guardians may also have additional privacy rights under the laws app
 
 ## 13. International Data Transfers
 
-TinyTots does not intentionally operate a developer-managed cloud database or learning-progress server.
+HootBloom does not intentionally operate a developer-managed cloud database or learning-progress server.
 
 However, third-party operating-system services, app stores, email providers, or cloud-assisted Text-to-Speech engines may process information under their own terms and privacy policies.
 
@@ -228,11 +228,11 @@ If future versions introduce online services, analytics, accounts, advertising, 
 
 ## 15. Contact Us
 
-If you have questions, concerns, or requests regarding this Privacy Policy or TinyTots, please contact:
+If you have questions, concerns, or requests regarding this Privacy Policy or HootBloom, please contact:
 
 **Developer:** Geeta Negi  
-**Application:** TinyTots  
+**Application:** HootBloom  
 **Email:** geetanegi550@gmail.com  
 ---
 
-**Thank you for trusting TinyTots as part of your child's early learning journey.**
+**Thank you for trusting HootBloom as part of your child's early learning journey.**
